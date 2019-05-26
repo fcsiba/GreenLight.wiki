@@ -1,6 +1,5 @@
 # Welcome to the Green Light wiki!
 
-***
 
 ## What is Green Light?
 
