@@ -1,4 +1,4 @@
-## The motivation behind GreenLight
+## The Motivation Behind GreenLight
 The current system requires organization employees to email the admin whenever they wish to invite guests to the organization. The email process is needlessly complex. The current email process takes a couple of days to grant clearance to the guests invited to the organization. It is inconvenient, and sometimes impossible, for the security personnel to verify the security clearance status of the guest upon arrival. Often, the employee has to go to the main gate to receive the guest upon arrival. Hence, it adds a lot of waiting time for the guest at the entrance.
 
 ## Project Goals
